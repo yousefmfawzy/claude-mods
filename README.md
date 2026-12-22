@@ -1,6 +1,6 @@
 # Claude Code mods
 
-A small plugin for [Claude Code](https://code.claude.com/docs) that I use myself.
+A small plugin for [Claude Code](https://code.claude.com/docs).
 
 ## context-meter
 
